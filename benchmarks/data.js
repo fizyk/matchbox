@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798085251920,
+  "lastUpdate": 1798085256537,
   "repoUrl": "https://github.com/fizyk/matchbox",
   "entries": {
     "Matchbox performance benchmarks on Python 3.11": [
@@ -72844,6 +72844,128 @@ window.BENCHMARK_DATA = {
             "unit": "iter/sec",
             "range": "stddev: 0.0007073542549044873",
             "extra": "mean: 10.95659031868151 msec\nrounds: 91"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "119339316+merger-application[bot]@users.noreply.github.com",
+            "name": "merger-application[bot]",
+            "username": "merger-application[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "9ead3e9a1a4ca08e4d85d2c888299f719f31a44c",
+          "message": "Merge pull request #916 from fizyk/dependabot/github_actions/fizyk-actions-reuse-32a8145a24\n\nBump the fizyk-actions-reuse group with 7 updates",
+          "timestamp": "2026-12-24T04:04:30Z",
+          "tree_id": "afcd5423442e94e495c0477ca027a8ed5c42a1f2",
+          "url": "https://github.com/fizyk/matchbox/commit/9ead3e9a1a4ca08e4d85d2c888299f719f31a44c"
+        },
+        "date": 1798085243479,
+        "tool": "pytest",
+        "benches": [
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_create[colour]",
+            "value": 14.028074454466715,
+            "unit": "iter/sec",
+            "range": "stddev: 0.003217353221695417",
+            "extra": "mean: 71.2856210769246 msec\nrounds: 13"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_create[legs]",
+            "value": 14.045643917270372,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0006914407464798711",
+            "extra": "mean: 71.19645107693574 msec\nrounds: 13"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_create[size]",
+            "value": 1.8596614705807122,
+            "unit": "iter/sec",
+            "range": "stddev: 0.005423935958804204",
+            "extra": "mean: 537.7322786000036 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_create[weight]",
+            "value": 1.9528132783663559,
+            "unit": "iter/sec",
+            "range": "stddev: 0.002879107011058716",
+            "extra": "mean: 512.0817289999991 msec\nrounds: 5"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_create[armrest]",
+            "value": 16.093098480296412,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0028936145769375924",
+            "extra": "mean: 62.13843786666378 msec\nrounds: 15"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsSameValueAndMatching]",
+            "value": 794499.5411549093,
+            "unit": "iter/sec",
+            "range": "stddev: 3.6233557892186423e-7",
+            "extra": "mean: 1.2586539679385704 usec\nrounds: 110169"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsDifferentValueAndMatching]",
+            "value": 725774.4740821051,
+            "unit": "iter/sec",
+            "range": "stddev: 5.599367809416173e-7",
+            "extra": "mean: 1.377838482491012 usec\nrounds: 148083"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsSameValueAndNotMatching]",
+            "value": 862347.7006064993,
+            "unit": "iter/sec",
+            "range": "stddev: 3.560655890351653e-7",
+            "extra": "mean: 1.1596250552957794 usec\nrounds: 147059"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsDifferentValueAndNotMatching]",
+            "value": 896373.8626328037,
+            "unit": "iter/sec",
+            "range": "stddev: 3.210240076875001e-7",
+            "extra": "mean: 1.1156059337370998 usec\nrounds: 174765"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsSameValueAndOneMatchingOtherNo]",
+            "value": 857422.2653067352,
+            "unit": "iter/sec",
+            "range": "stddev: 3.369204311883952e-7",
+            "extra": "mean: 1.1662864850404355 usec\nrounds: 176648"
+          },
+          {
+            "name": "benchmarks/test_matchbox_add.py::test_add[TwoElementsDifferentValueAndOneMatchingOtherNo]",
+            "value": 822962.7286892454,
+            "unit": "iter/sec",
+            "range": "stddev: 3.3947791618553534e-7",
+            "extra": "mean: 1.2151218580612106 usec\nrounds: 166973"
+          },
+          {
+            "name": "benchmarks/test_matchbox_match.py::test_match_matchbox",
+            "value": 134.41516364806722,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0001335013589852951",
+            "extra": "mean: 7.439636815220134 msec\nrounds: 92"
+          },
+          {
+            "name": "benchmarks/test_matchbox_match.py::test_match_one_after_another",
+            "value": 39.41133172411371,
+            "unit": "iter/sec",
+            "range": "stddev: 0.00033928370799280627",
+            "extra": "mean: 25.373413083327833 msec\nrounds: 36"
+          },
+          {
+            "name": "benchmarks/test_matchbox_match.py::test_match_one_for_multi_condition",
+            "value": 57.767799959592985,
+            "unit": "iter/sec",
+            "range": "stddev: 0.0004485396033018645",
+            "extra": "mean: 17.310681741376214 msec\nrounds: 58"
           }
         ]
       }
